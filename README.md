@@ -1,0 +1,1 @@
+# mangadex-synthetiq-books
